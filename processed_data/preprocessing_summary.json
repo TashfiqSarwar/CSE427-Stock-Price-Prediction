@@ -1,0 +1,27 @@
+{
+  "total_records": 772495,
+  "unique_stocks": 378,
+  "date_range": "2010-01-04 00:00:00 to 2020-04-02 00:00:00",
+  "features": [
+    "unique_id",
+    "ds",
+    "y",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "returns",
+    "ma_7",
+    "ma_30",
+    "volatility_7",
+    "price_range_ratio",
+    "volume_ma_7",
+    "volume_ratio",
+    "day_of_week",
+    "month",
+    "quarter",
+    "year"
+  ],
+  "preprocessing_date": "2026-01-02 15:17:31"
+}

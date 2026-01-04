@@ -1,0 +1,23 @@
+# Large data files
+processed_data/preprocessed_global_dataset.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Model checkpoints (optional - uncomment if too large)
+# lightning_logs/
