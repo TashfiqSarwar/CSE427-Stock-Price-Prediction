@@ -10,7 +10,8 @@ __pycache__/
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
-# Environment
+# Environment (virtual environments)
+.venv/
 venv/
 env/
 ENV/
