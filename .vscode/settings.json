@@ -11,6 +11,16 @@
   "python.analysis.autoFormatStrings": true,
   "python.analysis.completeFunctionParens": true,
 
+  // Performance Optimization - Reduce memory usage
+  "python.analysis.memory.keepLibraryAst": false,
+  "python.analysis.memory.keepLibraryLocalVariables": false,
+  "python.analysis.indexing": true,
+  "python.analysis.packageIndexDepths": [
+    {"name": "sklearn", "depth": 2},
+    {"name": "matplotlib", "depth": 2},
+    {"name": "torch", "depth": 2}
+  ],
+
   // Linting Configuration
   "python.linting.enabled": true,
   "python.linting.pylintEnabled": false,
@@ -45,7 +55,7 @@
 
   // Notebook-specific settings
   "notebook.formatOnSave.enabled": true,
-  "notebook.output.textLineLimit": 100,
+  "notebook.output.textLineLimit": 10000,
   "notebook.lineNumbers": "on",
   "notebook.cellToolbarLocation": {
     "default": "right",
@@ -98,7 +108,7 @@
   "editor.snippetSuggestions": "top",
 
   // Editor Visual Enhancements
-  "editor.minimap.enabled": true,
+  "editor.minimap.enabled": false,
   "editor.renderWhitespace": "selection",
   "editor.bracketPairColorization.enabled": true,
   "editor.guides.bracketPairs": "active",
@@ -133,6 +143,15 @@
     "**/.ipynb_checkpoints": true,
     "**/.DS_Store": true,
     "**/.git": false
+  },
+
+  // Performance: Don't watch large folders for changes
+  "files.watcherExclude": {
+    "**/processed_data/**": true,
+    "**/stocks/**": true,
+    "**/.venv/**": true,
+    "**/lightning_logs/**": true,
+    "**/__pycache__/**": true
   },
 
   // Terminal Configuration
@@ -171,5 +190,6 @@
   // ===== GIT INTEGRATION =====
   "git.enableSmartCommit": true,
   "git.confirmSync": false,
-  "git.autofetch": true
+  "git.autofetch": true,
+  "git.ignoreLimitWarning": true
 }
